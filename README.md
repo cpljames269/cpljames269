@@ -26,8 +26,9 @@ These repositories demonstrate practical scripting and automation for IT operati
 | [AlertTriage](https://github.com/cpljames269/AlertTriage) | Aggregates and prioritizes sample security alerts for review. |
 | [PhishingDetector](https://github.com/cpljames269/PhishingDetector) | Demonstrates basic email screening using authentication results and domain checks. |
 
-## Education & service
+## Education & professional development
 
 - B.S. in Cybersecurity — University of Phoenix
 - ISC2 Certified in Cybersecurity (CC)
+- [Microsoft Learn](https://learn.microsoft.com/en-us/users/jamesanderson-1227/) — ongoing professional development in Microsoft 365, Entra ID, Intune, Azure and endpoint security
 - U.S. Army veteran (2001–2004)
